@@ -1,0 +1,14 @@
+D:\belajar-coding\C#\PalindromChecker\bin\Debug\net8.0\PalindromChecker.exe
+D:\belajar-coding\C#\PalindromChecker\bin\Debug\net8.0\PalindromChecker.deps.json
+D:\belajar-coding\C#\PalindromChecker\bin\Debug\net8.0\PalindromChecker.runtimeconfig.json
+D:\belajar-coding\C#\PalindromChecker\bin\Debug\net8.0\PalindromChecker.dll
+D:\belajar-coding\C#\PalindromChecker\bin\Debug\net8.0\PalindromChecker.pdb
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.GeneratedMSBuildEditorConfig.editorconfig
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.AssemblyInfoInputs.cache
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.AssemblyInfo.cs
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.csproj.CoreCompileInputs.cache
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.dll
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\refint\PalindromChecker.dll
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.pdb
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\PalindromChecker.genruntimeconfig.cache
+D:\belajar-coding\C#\PalindromChecker\obj\Debug\net8.0\ref\PalindromChecker.dll

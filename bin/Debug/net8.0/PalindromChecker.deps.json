@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "PalindromChecker/1.0.0": {
+        "runtime": {
+          "PalindromChecker.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PalindromChecker/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
